@@ -31,4 +31,10 @@
         <item name="android:textColor">@color/purple</item>
         <item name="android:textSize">22sp</item>
     </style>
+
+    <style name="AvatarOption">
+        <item name="android:minHeight">46dp</item>
+        <item name="android:textColor">@color/text</item>
+        <item name="android:textSize">22sp</item>
+    </style>
 </resources>

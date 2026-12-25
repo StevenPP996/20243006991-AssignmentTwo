@@ -6,4 +6,16 @@
     <string name="leaderboard_empty">No scores yet</string>
     <string name="leaderboard_name">%1$s scored:</string>
     <string name="leaderboard_score">%1$d</string>
+    <string name="score_value">Score: %1$d</string>
+    <string name="enter_name">Enter name</string>
+    <string name="avatar_colour">Avatar Colour</string>
+    <string name="avatar_grey">Grey</string>
+    <string name="avatar_blue">Blue</string>
+    <string name="avatar_orange">Orange</string>
+    <string name="avatar_green">Green</string>
+    <string name="avatar_purple">Purple</string>
+    <string name="avatar_pink">Pink</string>
+    <string name="submit">Submit</string>
+    <string name="name_required">Enter a player name</string>
+    <string name="avatar_required">Choose an avatar colour</string>
 </resources>
