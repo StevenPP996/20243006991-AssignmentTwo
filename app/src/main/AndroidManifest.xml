@@ -5,6 +5,7 @@
         android:label="@string/app_name"
         android:supportsRtl="true"
         android:theme="@style/Theme.WhackAMole">
+        <activity android:name=".LeaderboardActivity" android:exported="false" />
         <activity
             android:name=".MainActivity"
             android:exported="true">

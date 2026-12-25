@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/surface"
+    android:orientation="vertical">
+
+    <ImageView
+        style="@style/Wordmark"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <TextView
+        style="@style/ScreenHeading"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:accessibilityHeading="true"
+        android:gravity="center"
+        android:text="@string/leaderboard" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_margin="20dp"
+        android:layout_weight="9">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tv_empty_leaderboard"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:paddingTop="10dp"
+                android:text="@string/leaderboard_empty"
+                android:textAppearance="?android:attr/textAppearanceMedium"
+                android:textColor="@color/muted_text"
+                android:visibility="gone" />
+
+            <include
+                android:id="@+id/leaderboard_row_1"
+                layout="@layout/leaderboard_row" />
+
+            <include
+                android:id="@+id/leaderboard_row_2"
+                layout="@layout/leaderboard_row" />
+
+            <include
+                android:id="@+id/leaderboard_row_3"
+                layout="@layout/leaderboard_row" />
+
+            <include
+                android:id="@+id/leaderboard_row_4"
+                layout="@layout/leaderboard_row" />
+
+            <include
+                android:id="@+id/leaderboard_row_5"
+                layout="@layout/leaderboard_row" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>
