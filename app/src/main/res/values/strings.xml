@@ -18,4 +18,7 @@
     <string name="submit">Submit</string>
     <string name="name_required">Enter a player name</string>
     <string name="avatar_required">Choose an avatar colour</string>
+    <string name="timer_value">Time: %1$d</string>
+    <string name="mole_hole">Hole %1$d, empty</string>
+    <string name="mole_visible">Hole %1$d, mole</string>
 </resources>
