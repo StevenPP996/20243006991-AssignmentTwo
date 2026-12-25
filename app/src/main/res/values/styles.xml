@@ -1,11 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <style name="Theme.WhackAMole" parent="android:style/Theme.Material.Light.NoActionBar">
+    <style name="Theme.WhackAMole" parent="Theme.WhackAMole.Base" />
+
+    <style name="Theme.WhackAMole.Base" parent="android:style/Theme.Material.Light.NoActionBar">
         <item name="android:windowBackground">@color/surface</item>
         <item name="android:statusBarColor">@color/purple</item>
         <item name="android:navigationBarColor">@android:color/black</item>
         <item name="android:windowLightStatusBar">false</item>
-        <item name="android:windowOptOutEdgeToEdgeEnforcement">true</item>
         <item name="android:colorAccent">@color/purple</item>
     </style>
 
@@ -23,8 +24,7 @@
 
     <style name="Wordmark">
         <item name="android:src">@drawable/img_wakamole_text</item>
-        <item name="android:scaleType">centerInside</item>
-        <item name="android:contentDescription">@string/app_name</item>
+        <item name="android:scaleType">fitCenter</item>
     </style>
 
     <style name="ScreenHeading">
