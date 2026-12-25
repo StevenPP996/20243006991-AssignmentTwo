@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple">#6750A4</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="text">#202124</color>
+    <color name="muted_text">#59565E</color>
+    <color name="button_ripple">#38FFFFFF</color>
+</resources>
